@@ -1,0 +1,5 @@
+node_modules/
+dist/vpn-tool-linux-x64
+dist/vpn-tool-linux-arm64
+dist/vpn-tool-linux-x64-musl
+dist/vpn-tool-linux-arm64-musl
